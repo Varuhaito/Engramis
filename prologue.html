@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prologue: Eryndis-9</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+            line-height: 1.9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .controls {
+            background: #111;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            border-bottom: 2px solid #333;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .controls label {
+            font-size: 0.8rem;
+            color: #888;
+            text-transform: uppercase;
+        }
+
+        .controls button, .controls select {
+            background: #222;
+            border: 1px solid #444;
+            color: #fff;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+
+        .controls button:hover, .controls select:hover {
+            background: #333;
+        }
+
+        #content-wrapper {
+            padding: 4rem 2rem;
+        }
+
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .content h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 3rem;
+        }
+        
+        .content p {
+            font-size: 1.2rem;
+            color: #cccccc;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Arabic Specific Styles - Font family is now handled by JS */
+        #content-ar {
+            direction: rtl;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="controls">
+        <div class="control-group">
+            <button id="lang-switch-btn">العربية</button>
+        </div>
+        <div class="control-group">
+             <label for="font-select">Font:</label>
+            <select id="font-select">
+                <option value="'Space Grotesk', sans-serif">Space Grotesk</option>
+                <option value="'Amiri', serif">Amiri</option>
+                <option value="serif">Serif</option>
+                <option value="sans-serif">Sans-Serif</option>
+            </select>
+        </div>
+        <div class="control-group">
+            <label>Size:</label>
+            <button id="font-decrease-btn">-</button>
+            <button id="font-increase-btn">+</button>
+        </div>
+        <div class="control-group">
+            <label>Align:</label>
+            <button onclick="setTextAlign('left')">Left</button>
+            <button onclick="setTextAlign('center')">Center</button>
+            <button onclick="setTextAlign('right')">Right</button>
+        </div>
+    </div>
+
+    <div id="content-wrapper">
+        <div class="content" id="content-en">
+            <h2>Prologue</h2>
+            <h1>Eryndis-9</h1>
+            <p>No one remembered Eryndis-9. The planet had been erased from every map, every archive, every memory—not by accident, nor by natural disaster, but by the will of the Continuum. Its methods were absolute and irreversible. Entire civilizations, histories, and cultures were obliterated as if they had never existed, leaving behind only faint, flickering traces.</p>
+            <p>Yet some fragments remained, fragile and stubborn, whispering to those who could listen. Yuzuki could hear them.</p>
+            <p>At the headquarters of the Memory Forensics Division under the Continuum Analysis Council, she stood before a star map shimmering with impossible coordinates of a lost planet. Her crimson eyes gleamed with unwavering focus as she traced the scattered points, while her long black hair cascaded over her shoulders like a silent shadow. She wore a black coat with wide sleeves, cinched by a belt from which a small silver talisman hung, layered over an asymmetrical skirt. Polished shoes completed her attire. On the nearby table rested her military cap and pipe—tools of her trade, and charms she carried against the void.</p>
+            <p>She had traced countless anomalies, pursued the faintest remnants of erased civilizations, and reconstructed memories that no one else could touch. But Eryndis-9 was different. The Continuum had not merely erased it—they had tried to silence it completely, leaving only shards screaming across the void, pleading to be remembered.</p>
+            <p>The capsule shuddered as it launched. Outside, the stars stretched into lines, and the silence of space pressed upon her. Her crimson eyes tested the faint pulses of lingering memories; every flicker was a heartbeat of what had been lost. Each shard carried sorrow, despair, and a story the universe had tried to bury.</p>
+            <p>The capsule pierced the planet’s atmospheric envelope. Below stretched a world suspended between existence and nothingness: half-finished cities hovering over black oceans, forests frozen mid-air, rivers collapsing into the void. Dust shimmered faintly as if clinging to what the Continuum could not fully erase.</p>
+            <p>Yuzuki set foot on the landing platform. Every movement stirred echoes: children reaching for mothers who would never respond, markets thriving for a moment, lovers frozen mid-embrace. She smiled faintly, teasing memories into awareness, yet a weight pressed on her chest—the weight of countless lives erased.</p>
+            <p>She wandered streets oscillating between reality and memory. Ghostly bridges flickered and bent into nothingnessو towers glittered then collapsed; whispers carried on the wind spoke of the Continuum’s cruelty. Her pipe dangled between her fingers, her hat tilted just so, her coat flowing behind her. Each shard she recorded was a challenge—a rebellion against total erasure.</p>
+            <p>As darkness fell, she reached the edge of a cliff overlooking a city that had never fully existed. Kneeling, she traced the dust with her clenched hand, whispering, “Even if the universe forgets you, I will remember you.” As she stood, her crimson eyes reflected the faint starlight, and one thing became clear: through Yuzuki, Eryndis-9 would never vanish completely, no matter what the Continuum tried to erase.</p>
+        </div>
+
+        <div class="content hidden" id="content-ar">
+            <h2>المقدمة</h2>
+            <h1>إيرينديس-9</h1>
+            <p>لم يتذكّر أحدٌ "إيرينديس-9". لقد مُحي الكوكب من كل خريطة، ومن كل أرشيف، ومن كل ذاكرة—ليس صدفة، ولا بفعل كارثة طبيعية، بل بإرادة الاستمرارية نفسها، حضارات بأكملها، وتواريخ، وثقافات، أُبيدت كما لو أنّها لم توجد قط، تاركةً خلفها سوى بقايا واهية، وميضًا متقطعًا خافتًا.</p>
+            <p>ومع ذلك، ظلّت شظايا متناثرة، هشة وعنيدة، تهمس لمن يقدر على الإصغاء. ويوزوكي كانت تسمعها.</p>
+            <p>في مقرّ "قسم الطب الشرعي للذاكرة" التابع لمجلس تحليل الاستمرارية، كانت تقف أمام خريطة نجمية تتلألأ عليها إحداثيات مستحيلة لكوكب طُمست آثاره. انعكس في عينيها القرمزيتين بريق ثابت وهي تحدّق في النقاط المتناثرة، فيما انسدل شعرها الأسود الطويل على كتفيها كظلٍّ صامت. ارتدت معطفاً أسود واسع الأكمام، يشدّه حزام تتدلّى منه تميمة فضية صغيرة، فوق تنّورة غير متناسقة الطبقات، أكمل مظهرها حذاء لامع يعكس نور الغرفة، وعلى الطاولة القريبة استقرت قبعتها وغليونها، أشبه بقرابين تُستحضر بها قوتها في مواجهة الفراغ.</p>
+            <p>لقد تتبّعت يوماً ما عدداً لا يُحصى من الشذوذات، ولحقت بأوهى بقايا حضارات ممحوة، وأعادت بناء ذكريات لم يستطع أحد سواها لمسها. لكن "إيرينديس-9" كان مختلفاً، فالاستمرارية لم تكتفِ بمحو الكوكب—بل حاولت إسكاتَه كلياً، تاركةً وراءها شظايا تصرخ عبر الفراغ، متوسّلة أن تُتذكّر.</p>
+            <p>ارتجّت الكبسولة وهي تنطلق. في الخارج، تمدّدت النجوم إلى خطوط، وضغط صمت الفضاء عليها. عيناها القرمزيتان اختبرتا الومضات الباهتة للذكريات العالقة؛ كل وميضٍ كان خفقة قلبٍ مما فُقد. كل شظية كانت تحمل حزناً، يأساً، وقصّة حاول الكون طمسها.</p>
+            <p>اخترقت الكبسولة غلاف الكوكب الجوي. وأسفلها امتدّ عالمٌ معلّق بين الوجود والعدم: مدن نصف مكتملة تحوم فوق محيطات سوداء، غابات متجمّدة في الهواء، أنهار تنهار إلى العدم. كان الغبار يتلألأ بخفوت، وكأنّه يتشبّث بما لم تستطع الاستمرارية محوه كلياً.</p>
+            <p>خطت يوزوكي فوق منصّة الهبوط. كل حركة منها أيقظت أصداء: أطفال يمدّون أيديهم نحو أمّهاتٍ لن يجيبوا أبداً، أسواق عامرة للحظة خاطفة، عشّاق متجمّدون في عناقهم الأخير. ابتسمت ابتسامة واهنة، مستدرِجة الذكريات إلى وعيها، لكن ثقلاً ما ضغط صدرها—ثقل حياةٍ لا تُحصى مُسحت من الوجود.</p>
+            <p>تجوّلت في شوارع تتأرجح بين الواقع والذكرى. جسور شبحية تومض ثم تنحني إلى العدم؛ أبراج تتلألأ ثم تنهار؛ همسات تحملها الرياح تحدّثت عن قسوة الاستمرارية. كان غليونها يتدلّى بين أصابعها، وقُبّعتها تميل بخفة، ومعطفها يتماوج خلفها. كل شظية كانت تدوّنها بمثابة تحدٍّ—تمرّدٍ على المحو التام.</p>
+            <p>ومع حلول الظلام، بلغت حافة منحدر يطلّ على مدينة لم توجد قط بشكل كامل. جثت على ركبتيها، ورسمت بأصابعها المشدودة خطوطاً على الغبار، هامسة: "حتى لو نسيك الكون، فسأتذكّرك أنا."</p>
+            <p>وحين وقفت، عكس بريق النجوم في عينيها القرمزيتين حقيقة جليّة: من يوزوكي، لن يختفي "إيرينديس-9" أبداً، مهما حاولت "الاستمرارية" محوه.</p>
+        </div>
+    </div>
+
+    <script>
+        const contentWrapper = document.getElementById('content-wrapper');
+        const contentEn = document.getElementById('content-en');
+        const contentAr = document.getElementById('content-ar');
+        const langSwitchBtn = document.getElementById('lang-switch-btn');
+        const fontSelect = document.getElementById('font-select');
+        const fontIncreaseBtn = document.getElementById('font-increase-btn');
+        const fontDecreaseBtn = document.getElementById('font-decrease-btn');
+
+        let isEnglish = true;
+        const englishDefaultFont = "'Space Grotesk', sans-serif";
+        const arabicDefaultFont = "'Amiri', serif";
+
+        // Set initial font
+        contentWrapper.style.fontFamily = englishDefaultFont;
+
+        // Language Switcher
+        langSwitchBtn.addEventListener('click', () => {
+            isEnglish = !isEnglish;
+            if (isEnglish) {
+                contentEn.classList.remove('hidden');
+                contentAr.classList.add('hidden');
+                langSwitchBtn.textContent = 'العربية';
+                document.documentElement.lang = 'en';
+                // Set default font for English and update dropdown
+                contentWrapper.style.fontFamily = englishDefaultFont;
+                fontSelect.value = englishDefaultFont;
+            } else {
+                contentEn.classList.add('hidden');
+                contentAr.classList.remove('hidden');
+                langSwitchBtn.textContent = 'English';
+                document.documentElement.lang = 'ar';
+                // Set default font for Arabic and update dropdown
+                contentWrapper.style.fontFamily = arabicDefaultFont;
+                fontSelect.value = arabicDefaultFont;
+            }
+        });
+
+        // Font Family Change
+        fontSelect.addEventListener('change', (event) => {
+            contentWrapper.style.fontFamily = event.target.value;
+        });
+
+        // Font Size Change
+        function changeFontSize(amount) {
+            const paragraphs = contentWrapper.querySelectorAll('p');
+            paragraphs.forEach(p => {
+                let currentSize = window.getComputedStyle(p, null).getPropertyValue('font-size');
+                let newSize = parseFloat(currentSize) + amount;
+                p.style.fontSize = newSize + 'px';
+            });
+        }
+
+        fontIncreaseBtn.addEventListener('click', () => changeFontSize(1));
+        fontDecreaseBtn.addEventListener('click', () => changeFontSize(-1));
+
+        // Text Alignment Change
+        function setTextAlign(alignment) {
+            contentWrapper.style.textAlign = alignment;
+        }
+
+    </script>
+</body>
+</html>
